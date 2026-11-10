@@ -113,7 +113,7 @@ class ProgrammingAnswerFields(BaseModel):
     files_attributes: list[ProgrammingFile] = Field(..., alias="files_attributes")
 
 class ProgrammingTestCases(BaseModel):
-    can_read_tests: bool = Field(..., alias="canReadTests")
+    can_read_tests: bool | None = Field(None, alias="canReadTests")
 
 class ProgrammingExplanation(BaseModel):
     correct: bool | None = None

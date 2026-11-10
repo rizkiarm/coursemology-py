@@ -77,7 +77,7 @@ class TestCaseResult(BaseModel):
     passed: bool
 
 class TestCase(BaseModel):
-    can_read_tests: bool = Field(..., alias="canReadTests")
+    can_read_tests: bool | None = Field(None, alias="canReadTests")
     public_test: list[TestCaseResult] | None = Field(None, alias="public_test")
     private_test: list[TestCaseResult] | None = Field(None, alias="private_test")
     evaluation_test: list[TestCaseResult] | None = Field(None, alias="evaluation_test")
